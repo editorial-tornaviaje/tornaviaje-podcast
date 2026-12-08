@@ -1,0 +1,24 @@
+[
+  {
+    "guid": "01_trafalgar-presentacion",
+    "archivo": "01_trafalgar_00_presentacion.mp3",
+    "titulo": "Trafalgar (Benito Pérez Galdós) — Presentación",
+    "descripcion": "Presentación de Trafalgar (Benito Pérez Galdós) por Editorial Tornaviaje. Descarga el audiolibro completo sin anuncios + mapa y glosario ilustrado en PDF aquí: https://tornaviaje.gumroad.com/l/Trafalgar",
+    "enlace": "https://tornaviaje.gumroad.com/l/Trafalgar",
+    "bytes": 3162285,
+    "duracion_s": 132,
+    "fecha_iso": "2026-12-08T20:20:00.842246+00:00",
+    "tipo": "trailer"
+  },
+  {
+    "guid": "01_trafalgar-cap01",
+    "archivo": "01_trafalgar_01_capitulo_01.mp3",
+    "titulo": "Trafalgar (Benito Pérez Galdós) — Capítulo 1 (Muestra gratuita)",
+    "descripcion": "Escucha el primer capítulo completo de Trafalgar (Benito Pérez Galdós). ¿Quieres escuchar la obra entera sin cortes junto con su material complementario en PDF? Consíguelo aquí: https://tornaviaje.gumroad.com/l/Trafalgar",
+    "enlace": "https://tornaviaje.gumroad.com/l/Trafalgar",
+    "bytes": 24147217,
+    "duracion_s": 1006,
+    "fecha_iso": "2026-12-08T20:20:10.842246+00:00",
+    "tipo": "full"
+  }
+]
