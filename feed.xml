@@ -32,6 +32,7 @@
       <itunes:duration>132</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>trailer</itunes:episodeType>
+      <itunes:image href="https://editorial-tornaviaje.github.io/tornaviaje-podcast/episodios/01_trafalgar_cover.jpg" />
     </item>
     <item>
       <title>Trafalgar (Benito Pérez Galdós) — Capítulo 1 (Muestra gratuita)</title>
@@ -43,6 +44,7 @@
       <itunes:duration>1006</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://editorial-tornaviaje.github.io/tornaviaje-podcast/episodios/01_trafalgar_cover.jpg" />
     </item>
   </channel>
 </rss>
